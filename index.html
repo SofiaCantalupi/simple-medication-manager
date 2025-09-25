@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medication Management System</title>
+    <script type="module" src="/js/script.js" def></script>
+</head>
+
+<body>
+    <main>
+
+        <section>
+            <h1>Medication Management System</h1>
+            <h2>Add a new medication to inventory</h2>
+
+            <form id="createMedication">
+                <label>
+                    Name
+                    <input name="name" id="medicationName" type="text" placeholder="Enter name..." required>
+                </label>
+
+                <label>
+                    Price
+                    <input name="price" id="medicationPrice" type="text" placeholder="Enter price..." required>
+                </label>
+
+                <label>
+                    Stock
+                    <input name="stock" id="medicationStock" type="text" placeholder="Enter stock..." required>
+                </label>
+
+                <label>
+                    URL Photo
+                    <input name="urlPhoto" type="url" placeholder="Enter photo URL...">
+                </label>
+
+
+                <button id="medicationSubmitBtn" type="submit">Add Medication</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>Medicament inventory</h2>
+            <div id="inventory"></div>
+
+        </section>
+    </main>
+
+
+</body>
+
+</html>
